@@ -1,0 +1,14 @@
+# Agentify starter: Support inbox first responder (https://agentify.fyi/templates/support-inbox)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Support inbox first responder"
+framework: strands
+config:
+  agentSlug: support-inbox
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
